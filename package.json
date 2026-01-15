@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "build": "cd vite-project && npm run build",
+    "dev": "cd vite-project && npm run dev",
+    "lint": "cd vite-project && npm run lint",
+    "preview": "cd vite-project && npm run preview"
+  },
+  "dependencies": {
+    "react-icons": "^5.5.0"
+  }
+}

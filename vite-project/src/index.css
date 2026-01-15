@@ -1,0 +1,350 @@
+body{
+  font-family: open;
+  margin: 20px 100px;
+  padding: 0 30px;
+  font-family: "Open Sans", sans-serif;
+
+}
+nav{
+  background-color: whitesmoke;
+  padding: 0 1.2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 50px;
+
+}
+h2{
+  color: brown;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.Fashion{
+  color: black;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.nav-links ul{
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  padding-right: 30px;
+  
+}
+
+a{
+  text-decoration: none;
+  color: black;
+  font-weight: normal;
+}
+
+a:hover{
+  color: brown;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+/* Hero image: responsive and non-overflowing */
+.hero {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 20px 50px;
+}
+.hero-content{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+}
+.hero-text{
+  flex: 1 1 320px;
+  text-align: justify;
+  max-width: 400px;
+}
+
+.hero-text p{
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+button{
+  background-color: brown;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 15px;
+}
+
+button a{
+  color: white;
+  text-decoration: none;
+}
+button:hover{
+  background-color: darkred;
+  transition: background-color 0.3s ease;
+  transform: translateY(5px);
+}
+
+.hero-image{
+  flex: 0 0 420px;
+  max-width: 100%;
+  /* overflow: hidden; */
+}
+.hero-image img{
+  display: block;
+  width: 400px;
+  max-width: 300%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.Third h2{
+ padding-left: 50px;
+}
+
+.Cards{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.Cards p{
+  text-align: left;
+  line-height: 1.5;
+  color: gray;
+}
+
+.Card1, .Card2, .Card3{
+  border: 1px solid lightgray;
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+
+.Card1:hover, .Card2:hover, .Card3:hover{
+  box-shadow: 4px 4px 12px rgba(0,0,0,0.2);
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.About-us{
+  padding: 30px 50px;
+  border-radius: 20px;
+  text-align: center;
+  gap: 1.5rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding-top: 30px;
+}
+
+.Dimage img{
+  width: 450px;
+  /* max-width: 600px; */
+  height: 450px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+.Dtext h3{
+  color: brown;
+  font-style: italic;
+  font-weight: bold;
+  text-align: left;
+}
+
+.Dtext p{
+  line-height: 1.6;
+  max-width: 500px;
+  text-align: justify;
+  color: gray;
+  /* justify-content: center; */
+}
+
+.foot-container{
+  background-color: brown;
+  color: white;
+  text-align: center;
+  padding: 20px 100px;
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.Brand h3{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.Brand p{
+  margin-top: 10px;
+  color: lightgray;
+  text-align: left;
+  padding: 0 35px;
+}
+.log img{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+.Info{
+  text-align: center;
+}
+
+.information a{
+  color: lightgray;
+  text-decoration: none;
+  display: block;
+  /* margin: 6px 0; */
+   align-items: center;
+}
+
+.information ul{
+  display: block;
+  text-align: center;
+  align-items: center;
+  list-style: none;
+  padding: 5px 0;
+  
+}
+
+.Medias{
+  display: block;
+  justify-content: center;
+  color: white;
+  align-items: center;
+
+}
+
+.Socials ul{
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  padding: 5px 0;
+  color: white;
+}
+
+/* Responsive: medium (<=768px) and small (<=640px) screens */
+@media (max-width: 768px) {
+  body{
+    margin: 16px 40px;
+    padding: 0 20px;
+  }
+  nav{
+    padding: 0 0.8rem;
+    border-radius: 20px;
+  }
+  .nav-links ul{
+    gap: 0.6rem;
+    padding-right: 10px;
+    flex-wrap: wrap;
+  }
+  .hero{
+    padding: 16px;
+  }
+  .hero-content{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+  }
+  .hero-text{
+    max-width: 100%;
+    text-align: center;
+  }
+  .hero-image{order: 2}
+  .hero-image img{
+    width: 100%;
+    height: auto;
+    max-width: 320px;
+    max-height: 320px;
+  }
+  .Cards{
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+  }
+  .Card1, .Card2, .Card3{
+    width: calc(50% - 16px);
+  }
+  .About-us{
+    flex-direction: column;
+    padding: 20px;
+  }
+  .Dimage img{
+    width: 100%;
+    height: auto;
+    max-width: 420px;
+  }
+  .foot-container{
+    flex-direction: column;
+    padding: 20px;
+    gap: 16px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 640px) {
+  body{
+    margin: 12px 12px;
+    padding: 0 12px;
+  }
+  nav{
+    padding: 8px 12px;
+    border-radius: 12px;
+  }
+  /* hide full nav on very small screens (replace with hamburger as needed) */
+  .nav-links ul{
+    display: none;
+  }
+  .hero{
+    padding: 12px;
+  }
+  .hero-content{
+    gap: 10px;
+  }
+  .hero-text p{
+    font-size: 1rem;
+  }
+  .hero-image img{
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+  }
+  .Cards{
+    flex-direction: column;
+    align-items: center;
+  }
+  .Card1, .Card2, .Card3{
+    width: 100%;
+  }
+  .About-us{
+    padding: 16px;
+  }
+  .Dimage img{
+    width: 100%;
+    height: auto;
+  }
+  .Brand p{
+    padding: 0;
+  }
+  .foot-container{
+    padding: 16px;
+  }
+  button{
+    width: 100%;
+  }
+}
