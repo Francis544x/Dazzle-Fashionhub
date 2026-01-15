@@ -3,7 +3,9 @@
     "build": "cd vite-project && npm run build",
     "dev": "cd vite-project && npm run dev",
     "lint": "cd vite-project && npm run lint",
-    "preview": "cd vite-project && npm run preview"
+    "preview": "cd vite-project && npm run preview",
+    "build:site": "npm ci --prefix vite-project && npm run build --prefix vite-project",
+    "deploy": "npm run build:site"
   },
   "dependencies": {
     "react-icons": "^5.5.0"
