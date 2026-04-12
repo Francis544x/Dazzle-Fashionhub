@@ -6,7 +6,7 @@ function Footer({ onAboutClick }) {
     return (
         <div className='foot-container'>
             <div className='Brand'>
-                <h3><span className='log'><img src={Logo} alt="Dazzle Fashion Logo" /></span>Dazzle <span className="Fashion">Fashion</span>Hub</h3>
+                <h3><span className='log'><img src={Logo} alt="Dazzle Fashion Logo" /></span>DazzlePro <span className="Fashion">Fashion</span>Hub</h3>
             </div>
 
             <div className='Info'>
