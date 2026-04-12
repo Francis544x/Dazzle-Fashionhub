@@ -7,7 +7,7 @@ function Hero() {
             <div className="hero-content">
                 <div className="hero-text">
                     <h2>
-                    Welcome to Dazzle Fashion  
+                    Welcome to DazzlePro Fashion  
                     </h2>
                     <p>
                     Discover the latest trends in fashion and elevate your style with our exclusive collections. Whether you're looking for casual wear or formal attire, Dazzle Fasshion has something for everyone. Explore now and dazzle the world with your unique fashion sense!
