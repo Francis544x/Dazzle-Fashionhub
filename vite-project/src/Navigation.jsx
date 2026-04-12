@@ -1,7 +1,7 @@
 function Navigation({ onAboutClick }) {
     return (
         <nav>
-            <h2>Dazzle <span className="Fashion">Fashion</span> Hub</h2>
+            <h2>DazzlePro <span className="Fashion">Fashion</span> Hub</h2>
             <div className="nav-links">
                 <ul>
                 <li><a href="#">Home</a></li>
